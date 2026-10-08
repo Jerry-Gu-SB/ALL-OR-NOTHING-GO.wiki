@@ -115,15 +115,18 @@
 | └── *`0, Random Voice`* | `type = PlaySnd` | Plays sound asset: `200, Random % 2` |
 | └── *`600, 1`* | `type = PlaySnd` | Plays sound asset: `0, 0` |
 | └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`600, 2`* | `type = ModifyHitDef` | Executes `ModifyHitDef` routine. |
 | └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
 | **`[Statedef 610`** | **JB** | — |
 | └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
 | └── *`0, Random Voice`* | `type = PlaySnd` | Plays sound asset: `200, Random % 2` |
 | └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`610, 3`* | `type = ModifyHitDef` | Executes `ModifyHitDef` routine. |
 | **`[Statedef 611`** | **JB-b** | — |
 | └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
 | └── *`230, 1`* | `type = PlaySnd` | Plays sound asset: `210,0` |
 | └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`630, 2`* | `type = ModifyHitDef` | Executes `ModifyHitDef` routine. |
 | **`[Statedef 615`** | **JC start** | — |
 | └── *`610, 2`* | `type = varset` | Executes `varset` routine. |
 | └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 620** |
@@ -132,6 +135,7 @@
 | └── *`640, 2`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
 | └── *`0, Random Sound`* | `type = PlaySnd` | Plays sound asset: `220, Random % 2` |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, 2`* | `type = ModifyHitDef` | Executes `ModifyHitDef` routine. |
 | └── *`640, 3`* | `type = HitDef` | Executes `HitDef` routine. |
 | **`[Statedef 621`** | **J[C]** | — |
 | └── *`640, 2`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
@@ -140,10 +144,12 @@
 | └── *`50, 2`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`Pal, 1`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, 2`* | `type = ModifyHitDef` | Executes `ModifyHitDef` routine. |
 | **`[Statedef 630`** | **J.6C** | — |
 | └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
 | └── *`230, 1`* | `type = PlaySnd` | Plays sound asset: `210,0` |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`630, 2`* | `type = ModifyHitDef` | Executes `ModifyHitDef` routine. |
 | **`[Statedef 800`** | **Throw** | — |
 | └── *`0, AttackDist`* | `type = AttackDist` | Executes `AttackDist` routine. |
 | └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
