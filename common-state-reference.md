@@ -358,6 +358,7 @@
 | └── *`803, 3`* | `type = ChangeState` | Redirects player to **State 802** |
 | └── *`803, 3`* | `type = ChangeState` | Redirects player to **State 801** |
 | **`[Statedef 812`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`0, Width`* | `type = Width` | value = 0,0 |
 | └── *`0, ChangeAnim2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
 | └── *`0, ChangeState`* | `type = SelfState` | Executes `SelfState` routine. |
