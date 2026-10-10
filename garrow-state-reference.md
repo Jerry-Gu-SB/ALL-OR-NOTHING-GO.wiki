@@ -25,36 +25,6 @@
 | **`[Statedef 195`** | **Taunt** | — |
 | └── *`181, 1`* | `type = playsnd` | Plays sound asset: `180, 0` |
 | └── *`195, 2`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 1000`** | **you HitDefs.** | — |
-| └── *`1000, 1`* | `type = PlaySnd` | Plays sound asset: `0, 3` |
-| └── *`1000, 2`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1000, 3`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1000, 4`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1000, 5`* | `type = HitDef` | Executes `HitDef` routine. |
-| └── *`1000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
-| └── *`1000, 6`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1000, 7`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 1010`** | **CNS difficulty: medium** | — |
-| └── *`1010, 1`* | `type = PlaySnd` | Plays sound asset: `0, 3` |
-| └── *`1010, 2`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1010, 3`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1010, 4`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1010, 5`* | `type = VelSet` | Executes `VelSet` routine. |
-| └── *`1010, 6`* | `type = HitDef` | Executes `HitDef` routine. |
-| └── *`1010, 7`* | `type = HitDef` | Executes `HitDef` routine. |
-| └── *`1010, 8`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 1020`** | **palette effects as well as after-image effects.** | — |
-| └── *`1020, Friction`* | `type = VelMul` | Executes `VelMul` routine. |
-| └── *`1020, Afterimage`* | `type = AfterImage` | Executes `AfterImage` routine. |
-| └── *`1020, Afterimage`* | `type = AfterImageTime` | Executes `AfterImageTime` routine. |
-| └── *`1020, Blink Yellow`* | `type = PalFX` | Executes `PalFX` routine. |
-| └── *`1020, 1`* | `type = PlaySnd` | Plays sound asset: `0, 3` |
-| └── *`1020, 2`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1020, 3`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1020, 4`* | `type = PosAdd` | Executes `PosAdd` routine. |
-| └── *`1020, 5`* | `type = VelSet` | Executes `VelSet` routine. |
-| └── *`1020, 6`* | `type = HitDef` | Executes `HitDef` routine. |
-| └── *`1020, 7`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1025`** | **See State 1020 for details** | — |
 | └── *`1025, Anim`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
 | └── *`1025, State`* | `type = ChangeState` | Redirects player to **State 1026** |

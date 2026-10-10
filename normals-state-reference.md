@@ -17,7 +17,6 @@
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`230, 3`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 215`** | **F.5B** | — |
-| └── *`240, 1`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
 | └── *`0, Random Voice`* | `type = PlaySnd` | Plays sound asset: `200, Random % 2` |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`240, 4`* | `type = ChangeState` | Redirects player to **State 0** |
