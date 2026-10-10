@@ -18,9 +18,9 @@
 | └── *`1110, 5`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1120`** | **22C Blood Cleaver** | — |
 | └── *`1,`* | `type = nothitby` | Executes `nothitby` routine. |
-| └── *`1120, Afterimage`* | `type = AfterImage` | Executes `AfterImage` routine. |
-| └── *`1120, Afterimage`* | `type = AfterImageTime` | Executes `AfterImageTime` routine. |
-| └── *`1120, Blink Yellow`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
 | └── *`1120, 1`* | `type = PlaySnd` | Plays sound asset: `0, 2` |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1110, 5`* | `type = ChangeState` | Redirects player to **State 0** |
