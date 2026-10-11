@@ -40,6 +40,7 @@
 | └── *`1,`* | `type = explod` | Executes `explod` routine. |
 | └── *`610, 2`* | `type = varset` | Executes `varset` routine. |
 | └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1011** |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1013** |
 | └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1012** |
 | **`[Statedef 1011`** | **Crescent Edge feint** | — |
 | └── *`240, 1`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
@@ -49,6 +50,16 @@
 | └── *`240, 1`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
 | └── *`1,`* | `type = explod` | Executes `explod` routine. |
 | └── *`Pal, 1`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1000, LifeAdd`* | `type = LifeAdd` | Executes `LifeAdd` routine. |
+| └── *`1000, LifeAdd`* | `type = LifeAdd` | Executes `LifeAdd` routine. |
+| └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1000, 7`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1013`** | **B Perfecr Crescent Edge** | — |
+| └── *`240, 1`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
+| └── *`1,`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`Pal, 1`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
 | └── *`1000, LifeAdd`* | `type = LifeAdd` | Executes `LifeAdd` routine. |
 | └── *`1000, LifeAdd`* | `type = LifeAdd` | Executes `LifeAdd` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
