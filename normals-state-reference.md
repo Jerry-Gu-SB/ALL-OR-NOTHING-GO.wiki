@@ -69,6 +69,8 @@
 | └── *`-2, grv`* | `type = VelAdd` | Executes `VelAdd` routine. |
 | └── *`610, Camera Shake`* | `type = EnvShake` | Executes `EnvShake` routine. |
 | └── *`610, 2`* | `type = varset` | Executes `varset` routine. |
+| └── *`-2, Wallbounce Type Set`* | `type = MapSet` | Executes `MapSet` routine. |
+| └── *`5223, Vel X`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`610, ChangeState`* | `type = ChangeState` | Redirects player to **State 233** |
