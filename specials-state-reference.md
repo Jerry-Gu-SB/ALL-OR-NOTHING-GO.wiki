@@ -7,6 +7,7 @@
 | :--- | :--- | :--- |
 | **`[Statedef 1000`** | **236A  Crescent Edge start** | — |
 | └── *`1,`* | `type = explod` | Executes `explod` routine. |
+| └── *`-2, Remove Effect`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
 | └── *`610, 2`* | `type = varset` | Executes `varset` routine. |
 | └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1001** |
 | └── *`209, Just Frame Release`* | `type = ChangeState` | Redirects player to **State 1003** |
