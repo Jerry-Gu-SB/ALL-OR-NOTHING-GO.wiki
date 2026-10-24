@@ -61,7 +61,6 @@
 | └── *`0, Vel`* | `type = velset` | Executes `velset` routine. |
 | └── *`240, 4`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 232`** | **66B** | — |
-| └── *`5223, Vel X`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`230, 1`* | `type = PlaySnd` | Plays sound asset: `210,0` |
 | └── *`0, Random Sound`* | `type = PlaySnd` | Plays sound asset: `220, Random % 2` |
 | └── *`621, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
@@ -72,6 +71,7 @@
 | └── *`610, 2`* | `type = varset` | Executes `varset` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`-2, Wallbounce Velocity Set`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`610, ChangeState`* | `type = ChangeState` | Redirects player to **State 233** |
 | **`[Statedef 233`** | **land** | — |
 | └── *`52, 1`* | `type = VelSet` | Executes `VelSet` routine. |
@@ -122,6 +122,7 @@
 | └── *`0, Random Voice`* | `type = PlaySnd` | Plays sound asset: `200, Random % 2` |
 | └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`610, 3`* | `type = ModifyHitDef` | Executes `ModifyHitDef` routine. |
+| └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
 | **`[Statedef 611`** | **JB-b** | — |
 | └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
 | └── *`230, 1`* | `type = PlaySnd` | Plays sound asset: `210,0` |
