@@ -5,8 +5,12 @@
 
 | State Number | Name / Input | Additional Notes |
 | :--- | :--- | :--- |
-| **`[Statedef -3`** | **States that are executed when in self's state file (use statedef -3)** | — |
+| **`[Statedef -3`** | **Custom Move/State** | — |
+| └── *`0, DisplayToClipboard`* | `type = DisplayToClipboard` | Executes `DisplayToClipboard` routine. |
 | └── *`-3, Landing Sound`* | `type = PlaySnd` | Plays sound asset: `40, 0` |
+| **`[Statedef -2`** | **States that are executed when in self's state file (use statedef -3)** | — |
+| └── *`-2, No 2C Cancel`* | `type = MapSet` | Executes `MapSet` routine. |
+| └── *`-2, No 5C Cancel`* | `type = MapSet` | Executes `MapSet` routine. |
 | **`[Statedef 170`** | **Custom Move/State** | — |
 | └── *`170, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
 | **`[Statedef 180`** | **Win state decider** | — |

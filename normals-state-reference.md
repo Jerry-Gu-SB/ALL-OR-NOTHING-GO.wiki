@@ -21,6 +21,7 @@
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`240, 4`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 220`** | **F.5C** | — |
+| └── *`-2, No 2C Cancel`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`210, 1`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
 | └── *`230, 1`* | `type = PlaySnd` | Plays sound asset: `210,0` |
 | └── *`0, Vel`* | `type = velset` | Executes `velset` routine. |
@@ -72,6 +73,7 @@
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, Wallbounce Velocity Set`* | `type = MapSet` | Executes `MapSet` routine. |
+| └── *`-2, Wallbounce Type Set`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`610, ChangeState`* | `type = ChangeState` | Redirects player to **State 233** |
 | **`[Statedef 233`** | **land** | — |
 | └── *`52, 1`* | `type = VelSet` | Executes `VelSet` routine. |
@@ -89,6 +91,7 @@
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`410, 4`* | `type = ChangeState` | Redirects player to **State 11** |
 | **`[Statedef 420`** | **2C** | — |
+| └── *`-2, No 5C Cancel`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`430, 1`* | `type = PlaySnd` | Plays sound asset: `0, 0` |
 | └── *`430, 1`* | `type = PlaySnd` | Plays sound asset: `220,2` |
 | └── *`1,`* | `type = explod` | Executes `explod` routine. |
@@ -141,7 +144,6 @@
 | **`[Statedef 621`** | **J[C]** | — |
 | └── *`640, 2`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
 | └── *`0, Random Sound`* | `type = PlaySnd` | Plays sound asset: `440,2` |
-| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`50, 2`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`Pal, 1`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |

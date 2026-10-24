@@ -21,6 +21,7 @@
 | └── *`-3, QuoteValue`* | `type = mapset` | Executes `mapset` routine. |
 | └── *`0, WinQuote Vs`* | `type = VictoryQuote` | Executes `VictoryQuote` routine. |
 | **`[Statedef -2`** | **Custom Move/State** | — |
+| └── *`-2, Corner Only WallSplat Check`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
 | └── *`Test`* | `type = Height` | Executes `Height` routine. |
 | └── *`Test`* | `type = Height` | Executes `Height` routine. |
@@ -99,9 +100,6 @@
 | └── *`-1, PARRY`* | `type = ChangeState` | Redirects player to **State 900 + 10*statetype = A** |
 | └── *`-1, Grab`* | `type = ChangeState` | Redirects player to **State 800** |
 | └── *`-1, Super Jump Cancel`* | `type = ChangeState` | Redirects player to **State 55** |
-| └── *`-1, Standing Deadzone`* | `type = ChangeState` | Redirects player to **State 700** |
-| └── *`-1, Aerial Deadzone`* | `type = ChangeState` | Redirects player to **State 710** |
-| └── *`-1, Guard Cancel Deadzone`* | `type = ChangeState` | Redirects player to **State 715** |
 | └── *`0, NotHitBy`* | `type = HitBy` | Executes `HitBy` routine. |
 | └── *`-2, Dash Cancel Override`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`-3, 	NO P-CANCEL`* | `type = MapAdd` | Executes `MapAdd` routine. |
