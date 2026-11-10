@@ -306,8 +306,10 @@
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
-| └── *`0, Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`0, Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, P1 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, P1 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, P2 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, P2 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
 | └── *`1600, 1`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1610, HOD Heavy`* | `type = HitDef` | Executes `HitDef` routine. |
