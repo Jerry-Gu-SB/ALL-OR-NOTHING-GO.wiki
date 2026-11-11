@@ -11,8 +11,6 @@
 | └── *`-4, Red Tint`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`-4, 22L Stack Set`* | `type = MapSet` | 0 = cannot armor, 1 = yes can. |
 | └── *`-4, 22M Stack Set`* | `type = MapSet` | Executes `MapSet` routine. |
-| └── *`-4, Red afterimage`* | `type = AfterImage` | Executes `AfterImage` routine. |
-| └── *`-2, Debug Info`* | `type = DisplayToClipboard` | Executes `DisplayToClipboard` routine. |
 | **`[Statedef 1000`** | **236A: Maximun missle** | — |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`1000, HitOverride`* | `type = HitOverride` | Executes `HitOverride` routine. |
@@ -71,8 +69,7 @@
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
-| └── *`0, Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`0, Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Trigger EX Cut-In Effect`* | `type = Helper` | Executes `Helper` routine. |
 | └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
 | └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S4000,10` |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `5,19` |
@@ -210,8 +207,7 @@
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
-| └── *`0, Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`0, Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Trigger EX Cut-In Effect`* | `type = Helper` | Executes `Helper` routine. |
 | └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
 | └── *`0, Pick Random`* | `type = VarRandom` | Executes `VarRandom` routine. |
 | └── *`0`* | `type = PlaySnd` | Plays sound asset: `1300,var(0)` |
@@ -306,10 +302,7 @@
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
-| └── *`0, P1 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`0, P1 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`0, P2 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`0, P2 Corner Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Trigger EX Cut-In Effect`* | `type = Helper` | Executes `Helper` routine. |
 | └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
 | └── *`1600, 1`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1610, HOD Heavy`* | `type = HitDef` | Executes `HitDef` routine. |
@@ -362,12 +355,11 @@
 | └── *`1000, LifeAdd`* | `type = LifeAdd` | Executes `LifeAdd` routine. |
 | └── *`2000, 22M Stack Set`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 2002`** | **22C Nia Maximum C** | — |
+| **`[Statedef 2002`** | **22C Nia Maximum C (EX version)** | — |
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
-| └── *`0,`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`0,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Trigger EX Cut-In Effect`* | `type = Helper` | Executes `Helper` routine. |
 | └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
 | └── *`50, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `2000,0` |
 | └── *`50, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `2001,3` |
@@ -375,6 +367,12 @@
 | └── *`1200, 2`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1,`* | `type = explod` | Executes `explod` routine. |
 | └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 6000`** | **EX Move Cut-In Helper [Statedef 6000]** | — |
+| └── *`6000, EX Cut-In Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6000, EX Cut-In Background Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6000, Destroy Self`* | `type = DestroySelf` | Executes `DestroySelf` routine. |
+| └── *`-4, Red afterimage`* | `type = AfterImage` | Executes `AfterImage` routine. |
+| └── *`-2, Debug Info`* | `type = DisplayToClipboard` | Executes `DisplayToClipboard` routine. |
 
 ***
 [<-Back to Wiki Home](Home)
