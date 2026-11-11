@@ -321,6 +321,21 @@
 | └── *`851, Set Air Physics`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
 | └── *`851, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
 | **`[Statedef 860`** | **Air Grabbed** | — |
+| **`[Statedef 900`** | **parry** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,0` |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1055, Assert`* | `type = ReversalDef` | Executes `ReversalDef` routine. |
+| └── *`1055, Assert`* | `type = hitoverride` | Executes `hitoverride` routine. |
+| └── *`900,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`300, 3`* | `type = Changestate` | Redirects player to **State 0** |
+| **`[Statedef 901`** | **parry attacj** | — |
+| └── *`900,`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`900,`* | `type = playerpush` | Executes `playerpush` routine. |
+| └── *`203, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 3`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`300, 3`* | `type = Changestate` | Redirects player to **State 0** |
 
 ***
 [<-Back to Wiki Home](Home)
