@@ -124,6 +124,7 @@
 | └── *`1000, HitOverride`* | `type = HitOverride` | Executes `HitOverride` routine. |
 | └── *`1000, Armor Off`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`1000, Reset NiaCannotLStackArmor`* | `type = MapSet` | Executes `MapSet` routine. |
+| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`621, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
 | └── *`1200, sound`* | `type = playsnd` | Plays sound asset: `1200, ifelse(Random < 500, 0, 2)` |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `5,19` |
@@ -132,11 +133,11 @@
 | └── *`210, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1200, 4`* | `type = ChangeState` | Redirects player to **State 1201** |
 | **`[Statedef 1211`** | **236A > 6A Big Drop!(22B stack)** | — |
-| └── *`3001, Red AfterImage`* | `type = AfterImage` | Executes `AfterImage` routine. |
 | └── *`621, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `210,0` |
 | └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`210, 1`* | `type = veladd` | Executes `veladd` routine. |
+| └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`610, ChangeState`* | `type = ChangeState` | Redirects player to **State 1212** |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
