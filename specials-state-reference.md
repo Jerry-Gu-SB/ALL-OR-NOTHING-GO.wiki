@@ -26,10 +26,11 @@
 | **`[Statedef 1001`** | **Lariat Fall** | — |
 | └── *`1001, Position`* | `type = PosSet` | Executes `PosSet` routine. |
 | └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | **`[Statedef 1001`** | **Lariat Fall** | — |
 | └── *`1001, Position`* | `type = PosSet` | Executes `PosSet` routine. |
 | └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 1010`** | **236B: Heavy Maximun missle** | — |
+| **`[Statedef 1010`** | **236M: Heavy Maximum Missle** | — |
 | └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S4000,10` |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `5,19` |
 | └── *`1200, sound`* | `type = playsnd` | Plays sound asset: `1200, 1` |
@@ -38,9 +39,12 @@
 | └── *`620, 2`* | `type = width` | Executes `width` routine. |
 | └── *`1100, Velocity`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`1200, Vel`* | `type = velset` | Executes `velset` routine. |
+| └── *`1100, Velocity`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`1200, Vel`* | `type = velset` | Executes `velset` routine. |
 | └── *`1200, Vel`* | `type = velmul` | Executes `velmul` routine. |
 | └── *`1200, Vel`* | `type = velAdd` | Executes `velAdd` routine. |
-| └── *`1200, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1200, STANDARD`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1200, M STACK`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`901,1`* | `type = TargetBind` | Executes `TargetBind` routine. |
 | └── *`1200, 2`* | `type = ChangeState` | Redirects player to **State 1011** |
 | └── *`1010, Anim`* | `type = changeanim` | Executes `changeanim` routine. |
@@ -55,6 +59,7 @@
 | └── *`901, Throw`* | `type = TargetState` | Executes `TargetState` routine. |
 | └── *`901,1`* | `type = TargetBind` | Executes `TargetBind` routine. |
 | └── *`1100, Velocity`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`1100, Velocity`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`3100, VelAdd`* | `type = veladd` | Executes `veladd` routine. |
 | └── *`1510,1`* | `type = ChangeState` | Redirects player to **State 1012** |
 | **`[Statedef 1012`** | **Lariat Hit** | — |
@@ -64,7 +69,9 @@
 | └── *`1012, width`* | `type = width` | Executes `width` routine. |
 | └── *`903, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
 | └── *`1200, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1200, 1`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1205, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | **`[Statedef 1019`** | **236C: EX Maximun missle (reuse from original code)** | — |
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
@@ -121,10 +128,10 @@
 | └── *`1510,1`* | `type = changeanim2` | Executes `changeanim2` routine. |
 | **`[Statedef 1210`** | **236A: Maximum Missile (22B stacks)** | — |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
+| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`1000, HitOverride`* | `type = HitOverride` | Executes `HitOverride` routine. |
 | └── *`1000, Armor Off`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`1000, Reset NiaCannotLStackArmor`* | `type = MapSet` | Executes `MapSet` routine. |
-| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`621, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
 | └── *`1200, sound`* | `type = playsnd` | Plays sound asset: `1200, ifelse(Random < 500, 0, 2)` |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `5,19` |
@@ -132,7 +139,7 @@
 | └── *`621, 1`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`210, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1200, 4`* | `type = ChangeState` | Redirects player to **State 1201** |
-| **`[Statedef 1211`** | **236A > 6A Big Drop!(22B stack)** | — |
+| **`[Statedef 1211`** | **236A > 6A Big Drop!** | — |
 | └── *`621, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `210,0` |
 | └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
@@ -150,13 +157,13 @@
 | └── *`52, 1`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`52, 2`* | `type = PosSet` | Executes `PosSet` routine. |
 | └── *`52, 5`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 1213`** | **236A 6B Afterburner (22B stack)** | — |
-| └── *`3001, Red AfterImage`* | `type = AfterImage` | Executes `AfterImage` routine. |
+| **`[Statedef 1213`** | **236A 6B Afterburner** | — |
 | └── *`200, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `0,3` |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `210,0` |
 | └── *`0, Vel`* | `type = velset` | Executes `velset` routine. |
 | └── *`610, Camera Shake`* | `type = EnvShake` | Executes `EnvShake` routine. |
 | └── *`1,`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
