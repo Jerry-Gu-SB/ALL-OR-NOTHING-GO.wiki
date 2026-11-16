@@ -227,6 +227,18 @@
 | └── *`650, CtrlSet`* | `type = CtrlSet` | Executes `CtrlSet` routine. |
 | └── *`650, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`650, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
+| **`[Statedef 670`** | **6A** | — |
+| └── *`200, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `0,3` |
+| └── *`0, Random Sound`* | `type = PlaySnd` | Plays sound asset: `670, Random % 3` |
+| └── *`200, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2, Starter Level`* | `type = MapSet` | Executes `MapSet` routine. |
+| └── *`-2, P1 Value Set`* | `type = MapSet` | 100% Starting DMG |
+| └── *`-2, P2 Value Set`* | `type = MapSet` | 85% DMG For next hit |
+| └── *`-2, P2 Accumulation - Scale`* | `type = MapSet` | Executes `MapSet` routine. |
+| └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, Jump Cancel`* | `type = MapSet` | Executes `MapSet` routine. |
+| └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 700`** | **3C Attempt** | — |
 | └── *`700, 1`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`0, Vel`* | `type = velset` | Executes `velset` routine. |
