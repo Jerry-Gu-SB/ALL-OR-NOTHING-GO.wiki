@@ -376,6 +376,8 @@
 | └── *`1,`* | `type = explod` | Executes `explod` routine. |
 | └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 6000`** | **EX Move Cut-In Helper [Statedef 6000]** | — |
+| └── *`6000, EX Freeze Frame`* | `type = SuperPause` | Executes `SuperPause` routine. |
+| └── *`6000, UNIB Zoom In`* | `type = Zoom` | Executes `Zoom` routine. |
 | └── *`6000, EX Cut-In Effect`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`6000, EX Cut-In Background Effect`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`6000, Destroy Self`* | `type = DestroySelf` | Executes `DestroySelf` routine. |
