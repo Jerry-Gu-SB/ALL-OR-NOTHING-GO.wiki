@@ -26,10 +26,6 @@
 | **`[Statedef 1001`** | **Lariat Fall** | — |
 | └── *`1001, Position`* | `type = PosSet` | Executes `PosSet` routine. |
 | └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
-| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
-| **`[Statedef 1001`** | **Lariat Fall** | — |
-| └── *`1001, Position`* | `type = PosSet` | Executes `PosSet` routine. |
-| └── *`200, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1010`** | **236M: Heavy Maximum Missle** | — |
 | └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S4000,10` |
 | └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `5,19` |
@@ -73,6 +69,7 @@
 | └── *`1205, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
 | └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | **`[Statedef 1019`** | **236C: EX Maximun missle (reuse from original code)** | — |
+| └── *`1019, CtrlSet Cancelling`* | `type = CtrlSet` | Executes `CtrlSet` routine. |
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
@@ -94,34 +91,14 @@
 | └── *`1010, Anim`* | `type = changeanim` | Executes `changeanim` routine. |
 | └── *`1010, ChangeState`* | `type = ChangeState` | Redirects player to **State 1001** |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
+| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`1000, HitOverride`* | `type = HitOverride` | Executes `HitOverride` routine. |
 | └── *`1000, Armor Off`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`1000, Reset NiaCannotLStackArmor`* | `type = MapSet` | Executes `MapSet` routine. |
-| **`[Statedef 1111`** | **Lariat Drag** | — |
-| └── *`1000, 0`* | `type = TargetFacing` | Executes `TargetFacing` routine. |
-| └── *`210, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `5,19` |
-| └── *`1100, Effect`* | `type = PlaySnd` | Plays sound asset: `s40,0` |
-| └── *`901, Throw`* | `type = TargetState` | Executes `TargetState` routine. |
-| └── *`901,1`* | `type = TargetBind` | Executes `TargetBind` routine. |
-| └── *`1100, Velocity`* | `type = VelSet` | Executes `VelSet` routine. |
-| └── *`3100, VelAdd`* | `type = veladd` | Executes `veladd` routine. |
-| └── *`1510,1`* | `type = ChangeState` | Redirects player to **State 1112** |
-| **`[Statedef 1112`** | **Lariat Hit** | — |
-| └── *`220, Position`* | `type = PosSet` | Executes `PosSet` routine. |
-| └── *`1012, width`* | `type = width` | Executes `width` routine. |
-| └── *`1012, width`* | `type = width` | Executes `width` routine. |
-| └── *`1012, width`* | `type = width` | Executes `width` routine. |
-| └── *`903, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
-| └── *`1200, 1`* | `type = HitDef` | Executes `HitDef` routine. |
-| └── *`1205, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1201`** | **land** | — |
 | └── *`52, 1`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`52, 2`* | `type = PosSet` | Executes `PosSet` routine. |
 | └── *`52, 5`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 1207`** | **p2grabbed, dashing** | — |
-| └── *`1201, screenbound`* | `type = screenbound` | Executes `screenbound` routine. |
-| └── *`806, ChangeAnim2`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
-| └── *`1510,1`* | `type = changeanim2` | Executes `changeanim2` routine. |
 | **`[Statedef 1207`** | **p2grabbed, dashing** | — |
 | └── *`1201, screenbound`* | `type = screenbound` | Executes `screenbound` routine. |
 | └── *`806, ChangeAnim2`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
