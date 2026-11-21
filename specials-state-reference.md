@@ -155,6 +155,7 @@
 | └── *`220, Stop`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`620, 2`* | `type = width` | Executes `width` routine. |
 | └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`1600, 1`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`610, ChangeState`* | `type = ChangeState` | Redirects player to **State 1301** |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
@@ -188,6 +189,25 @@
 | └── *`52, 1`* | `type = posset` | Executes `posset` routine. |
 | └── *`52, 1`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`611,2`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1313`** | **j.214A Crash Landing HIT** | — |
+| └── *`1313, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`1313, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`1313, SprPriority`* | `type = SprPriority` | Executes `SprPriority` routine. |
+| └── *`1313, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`1313, Voiceline`* | `type = PlaySnd` | Plays sound asset: `1600, Random % 4` |
+| └── *`1601, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 6` |
+| └── *`0`* | `type = Zoom` | Executes `Zoom` routine. |
+| └── *`1601, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 4` |
+| └── *`1313, Bind 1`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1313, Bind 2`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1313, Bind 3`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1313, Bind 4`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1313, Bind 5`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1313, Bind 6`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1313, Bind 7`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1313, Hurt`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`1313, Throw`* | `type = TargetState` | Executes `TargetState` routine. |
+| └── *`1313, State End`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1315`** | **j.214C Crash Landing** | — |
 | └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
 | └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
@@ -213,6 +233,13 @@
 | └── *`52, 1`* | `type = posset` | Executes `posset` routine. |
 | └── *`52, 1`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`1200, 4`* | `type = ChangeState` | Redirects player to **State 11** |
+| **`[Statedef 1323`** | **j. 214A P2 Getting Thrown** | — |
+| └── *`1323, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| **`[Statedef 1324`** | **j.214A P2 Recovery** | — |
+| └── *`1324, 1`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`1324, 2`* | `type = ChangeState` | Redirects player to **State 5200** (*HITFALL_RECOVER*) |
+| └── *`1324, 3`* | `type = SelfState` | HITFALL_AIRRECOVER |
+| └── *`1324, 4`* | `type = SelfState` | Hit ground |
 | **`[Statedef 1600`** | **214A: Hug of Destruction Attempt Light** | — |
 | └── *`1600, 1`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1600, HOD Heavy`* | `type = HitDef` | Executes `HitDef` routine. |
