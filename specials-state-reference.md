@@ -252,11 +252,10 @@
 | └── *`0, JORMUNGANDR DEFAULT HITDEF`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`610, ChangeState`* | `type = ChangeState` | Redirects player to **State 1324** |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
-| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`1000, HitOverride`* | `type = HitOverride` | Executes `HitOverride` routine. |
 | └── *`1000, Armor Off`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`1000, Reset NiaCannotLStackArmor`* | `type = MapSet` | Executes `MapSet` routine. |
-| **`[Statedef 1321`** | **j.214C EX Crash Landing HIT** | — |
+| **`[Statedef 1321`** | **j.214C Crash Landing HIT** | — |
 | └── *`1301, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
 | └── *`1301, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`1301, SprPriority`* | `type = SprPriority` | Executes `SprPriority` routine. |
@@ -273,14 +272,18 @@
 | └── *`1321, Bind 4`* | `type = TargetBind` | Executes `TargetBind` routine. |
 | └── *`1321, Bind 5`* | `type = TargetBind` | Executes `TargetBind` routine. |
 | └── *`1321, Bind 6`* | `type = TargetBind` | Executes `TargetBind` routine. |
-| └── *`1321, Bind 7`* | `type = TargetBind` | Executes `TargetBind` routine. |
 | └── *`1321, Hurt`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`1321, Combo Counter`* | `type = HitAdd` | Executes `HitAdd` routine. |
+| └── *`0, JORMUNGANDR DEFAULT HITDEF, STANDARD`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, JORMUNGANDR DEFAULT HITDEF, M STACK`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`1321, Throw`* | `type = TargetState` | Executes `TargetState` routine. |
+| └── *`1000, M Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`1321, State End`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 1322`** | **j.214C P2 Getting Trown** | — |
+| **`[Statedef 1322`** | **j.214C P2 Getting Thrown** | — |
 | └── *`1322, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
 | **`[Statedef 1323`** | **j.214C P2 Recovery** | — |
 | └── *`1323, 1`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`1303, 4`* | `type = SelfState` | Executes `SelfState` routine. |
 | **`[Statedef 1324`** | **j.214C Landing** | — |
 | └── *`611, EnvShake`* | `type = FallEnvShake` | Executes `FallEnvShake` routine. |
 | └── *`611, Var`* | `type = VarSet` | Executes `VarSet` routine. |
