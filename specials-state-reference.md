@@ -11,7 +11,7 @@
 | └── *`-4, Red Tint`* | `type = PalFX` | Executes `PalFX` routine. |
 | └── *`-4, 22L Stack Set`* | `type = MapSet` | 0 = cannot armor, 1 = yes can. |
 | └── *`-4, 22M Stack Set`* | `type = MapSet` | Executes `MapSet` routine. |
-| **`[Statedef 1000`** | **236A: Maximun missle** | — |
+| **`[Statedef 1000`** | **236A: Maximum missle** | — |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
 | └── *`1000, HitOverride`* | `type = HitOverride` | Executes `HitOverride` routine. |
 | └── *`1000, Armor Off`* | `type = MapSet` | Executes `MapSet` routine. |
