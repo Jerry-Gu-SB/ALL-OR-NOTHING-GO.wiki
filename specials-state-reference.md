@@ -87,7 +87,7 @@
 | └── *`1200, Vel`* | `type = velAdd` | Executes `velAdd` routine. |
 | └── *`1200, 1`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`901,1`* | `type = TargetBind` | Executes `TargetBind` routine. |
-| └── *`1200, 2`* | `type = ChangeState` | Redirects player to **State 1011** |
+| └── *`1200, 2`* | `type = ChangeState` | Redirects player to **State 1020** |
 | └── *`1010, Anim`* | `type = changeanim` | Executes `changeanim` routine. |
 | └── *`1010, ChangeState`* | `type = ChangeState` | Redirects player to **State 1001** |
 | └── *`1000, L Stack Decrement`* | `type = MapAdd` | Executes `MapAdd` routine. |
@@ -95,6 +95,14 @@
 | └── *`1000, HitOverride`* | `type = HitOverride` | Executes `HitOverride` routine. |
 | └── *`1000, Armor Off`* | `type = MapSet` | Executes `MapSet` routine. |
 | └── *`1000, Reset NiaCannotLStackArmor`* | `type = MapSet` | Executes `MapSet` routine. |
+| **`[Statedef 1020`** | **Lariat Drag EX** | — |
+| └── *`1000, 0`* | `type = TargetFacing` | Executes `TargetFacing` routine. |
+| └── *`1100, Effect`* | `type = PlaySnd` | Plays sound asset: `s40,0` |
+| └── *`901, Throw`* | `type = TargetState` | Executes `TargetState` routine. |
+| └── *`901,1`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`1100, Velocity`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`3100, VelAdd`* | `type = veladd` | Executes `veladd` routine. |
+| └── *`1510,1`* | `type = ChangeState` | Redirects player to **State 1012** |
 | **`[Statedef 1201`** | **land** | — |
 | └── *`52, 1`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`52, 2`* | `type = PosSet` | Executes `PosSet` routine. |
