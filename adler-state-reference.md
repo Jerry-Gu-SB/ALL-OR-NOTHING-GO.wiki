@@ -1,0 +1,2150 @@
+# ADLER — Character State Reference
+
+> [!NOTE]
+> This reference page is auto-generated directly from `Adler.cns`. Do not edit manually.
+
+| State Number | Name / Input | Additional Notes |
+| :--- | :--- | :--- |
+| **`[Statedef 160`** | **Custom Move/State** | — |
+| └── *`160,`* | `type = PlaySnd` | Plays sound asset: `160, 0` |
+| └── *`160, 1`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`160,`* | `type = afterimage` | Executes `afterimage` routine. |
+| └── *`161,`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`160,`* | `type = HitBy` | Executes `HitBy` routine. |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`160,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`160, 5`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 161`** | **Custom Move/State** | — |
+| └── *`161,`* | `type = PlaySnd` | Plays sound asset: `160, 0` |
+| └── *`161,`* | `type = afterimage` | Executes `afterimage` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`161, 1`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`161, 1`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`161,`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`161,`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`160,`* | `type = HitBy` | Executes `HitBy` routine. |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`161,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`161, 5`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 162`** | **Custom Move/State** | — |
+| └── *`162,`* | `type = PlaySnd` | Plays sound asset: `160, 0` |
+| └── *`162,`* | `type = afterimage` | Executes `afterimage` routine. |
+| └── *`161,`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`161,`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`160,`* | `type = HitBy` | Executes `HitBy` routine. |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`162,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`162, 5`* | `type = changestate` | Redirects player to **State 51** |
+| **`[Statedef 170`** | **CNS difficulty: basic** | — |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `170,0+random%2` |
+| └── *`170, 1`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| **`[Statedef 180`** | **CNS difficulty: basic** | — |
+| └── *`180, 1`* | `type = ChangeState` | Redirects player to **State 181** |
+| └── *`180, 1`* | `type = ChangeState` | Redirects player to **State 182** |
+| └── *`180, 1`* | `type = ChangeState` | Redirects player to **State 183** |
+| **`[Statedef 181`** | **Round Win** | — |
+| └── *`181, 1`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `181,0+random%2` |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `0,1` |
+| └── *`181, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `8999,0` |
+| **`[Statedef 182`** | **Match Win** | — |
+| └── *`181, 1`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `182,0` |
+| └── *`181, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `8999,0` |
+| **`[Statedef 183`** | **Astral Heat Win** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,6` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,7` |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`8670,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`8670,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`183, 1`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `183,0` |
+| └── *`182, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `8999,0` |
+| **`[Statedef 191`** | **Intro** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `191,0` |
+| └── *`191, 2`* | `type = AssertSpecial` | Executes `AssertSpecial` routine. |
+| └── *`191, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 192`** | **Intro 2** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `195,0` |
+| └── *`191, 2`* | `type = AssertSpecial` | Executes `AssertSpecial` routine. |
+| └── *`191, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 195`** | **Taunt** | — |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `195,0` |
+| └── *`195, 2`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, PowerAdd`* | `type = PowerAdd` | Executes `PowerAdd` routine. |
+| └── *`195, 2`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 196`** | **Custom Move/State** | — |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 200`** | **Custom Move/State** | — |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 3` |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 201`** | **Custom Move/State** | — |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 3` |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 202`** | **Custom Move/State** | — |
+| └── *`100, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`0, Width`* | `type = Width` | Executes `Width` routine. |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 203`** | **Custom Move/State** | — |
+| └── *`0, Width`* | `type = Width` | Executes `Width` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 57** |
+| **`[Statedef 204`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `205, 0+random%2` |
+| └── *`1,`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `150, 0` |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`215,`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`410, 1`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`410, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`410`* | `type = varset` | Executes `varset` routine. |
+| └── *`400, 4`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 210`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`1,`* | `type = velset` | Executes `velset` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`211, 5`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 211`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 212`** | **Custom Move/State** | — |
+| └── *`0, Width`* | `type = Width` | Executes `Width` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 213`** | **Custom Move/State** | — |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 214`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `850, 0` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `800, 2` |
+| └── *`830, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 1` |
+| └── *`830, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, PlayerPush`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`810, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 217`** | **Custom Move/State** | — |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | S,A,C,L |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814, ChangeState`* | `type = changestate` | Redirects player to **State 6050** |
+| **`[Statedef 220`** | **Custom Move/State** | — |
+| └── *`0, Width`* | `type = Width` | Executes `Width` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 2` |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`220`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 221`** | **Custom Move/State** | — |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
+| **`[Statedef 230`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`100, 1`* | `type = velmul` | Executes `velmul` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`100, 1`* | `type = playsnd` | Plays sound asset: `0,5` |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 240`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 260`** | **-** | — |
+| └── *`1403,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1403,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1403, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1403, 3`* | `type = ChangeState` | Redirects player to **State 261** |
+| **`[Statedef 261`** | **Custom Move/State** | — |
+| └── *`1404,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1404,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`1404,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1404, ChangeState`* | `type = changestate` | Redirects player to **State 6050** |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1404, 2`* | `type = ChangeState` | Redirects player to **State 262** |
+| **`[Statedef 262`** | **Custom Move/State** | — |
+| └── *`1405, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 1` |
+| └── *`1405,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1405,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1405,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`1405,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1405, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, ChangeState`* | `type = changestate` | Redirects player to **State 6050** |
+| **`[Statedef 270`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `161, 0+random%3` |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`6060, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1,`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `150, 0` |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 271`** | **-** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `161, 0+random%3` |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`6060, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1,`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `150, 0` |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 275`** | **-** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlayerPush`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`0, BindToRoot`* | `type = BindToRoot` | Executes `BindToRoot` routine. |
+| └── *`0, Width`* | `type = Width` | Executes `Width` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, DestroySelf`* | `type = DestroySelf` | Executes `DestroySelf` routine. |
+| **`[Statedef 300`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`300, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`300, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`300, 2`* | `type = PlaySnd` | Plays sound asset: `0, 0` |
+| └── *`300, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 301`** | **Custom Move/State** | — |
+| └── *`300, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`300, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`300, Var`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`300, 2`* | `type = PlaySnd` | Plays sound asset: `0, 1` |
+| └── *`300, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 302`** | **Custom Move/State** | — |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`300, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`300, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`300, Var`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`300, 2`* | `type = PlaySnd` | Plays sound asset: `0, 2` |
+| └── *`300, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 400`** | **Custom Move/State** | — |
+| └── *`400, 1`* | `type = PlaySnd` | Plays sound asset: `0, 2` |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`400, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`400, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`400, 4`* | `type = ChangeState` | Redirects player to **State 11** |
+| **`[Statedef 401`** | **Custom Move/State** | — |
+| └── *`-2, Var`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`400, 1`* | `type = PlaySnd` | Plays sound asset: `0, 0` |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`400, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`400, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`400, 4`* | `type = ChangeState` | Redirects player to **State 11** |
+| **`[Statedef 410`** | **Custom Move/State** | — |
+| └── *`410, 1`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`410, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`410, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`400, 4`* | `type = ChangeState` | Redirects player to **State 11** |
+| **`[Statedef 420`** | **Custom Move/State** | — |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`420, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 2` |
+| └── *`420, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`420, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`420, 4`* | `type = ChangeState` | Redirects player to **State 11** |
+| **`[Statedef 421`** | **Custom Move/State** | — |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`420, 2`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `204, 2` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`420, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`420, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`420, 4`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 600`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`600, 1`* | `type = PlaySnd` | Plays sound asset: `0, 0` |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
+| **`[Statedef 601`** | **Custom Move/State** | — |
+| └── *`600, 1`* | `type = PlaySnd` | Plays sound asset: `0, 2` |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`600, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
+| **`[Statedef 610`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 0+random%3` |
+| └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 611`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `211, 0+random%3` |
+| └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
+| **`[Statedef 620`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `200, 2` |
+| └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
+| **`[Statedef 621`** | **-** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `211, 0+random%3` |
+| └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`610, 2`* | `type = PlaySnd` | Plays sound asset: `900, 1` |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`610, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, 3`* | `type = changestate` | Redirects player to **State 51** |
+| **`[Statedef 630`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `230, 0+random%2` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,1` |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 800`** | **Custom Move/State** | — |
+| └── *`-1, Grab`* | `type = ChangeState` | Redirects player to **State 410** |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `801, 1` |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 801`** | **Custom Move/State** | — |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`810, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 1` |
+| └── *`810, Bind 1`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 806** |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 810** |
+| **`[Statedef 802`** | **Custom Move/State** | — |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`810, Bind 1`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`810, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 1` |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 806** |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 819** |
+| **`[Statedef 805`** | **Custom Move/State** | — |
+| └── *`811, 1`* | `type = playerpush` | Executes `playerpush` routine. |
+| └── *`811, 1`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`811, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| **`[Statedef 806`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `801, 0` |
+| └── *`811, 1`* | `type = playsnd` | Plays sound asset: `150, 0` |
+| └── *`811, 1`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`811, 1`* | `type = playerpush` | Executes `playerpush` routine. |
+| └── *`811, 1`* | `type = velmul` | Executes `velmul` routine. |
+| └── *`811, 1`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 0** |
+| **`[Statedef 807`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`811, 1`* | `type = playerpush` | Executes `playerpush` routine. |
+| └── *`811, 1`* | `type = velmul` | Executes `velmul` routine. |
+| └── *`811, 1`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 810`** | **Custom Move/State** | — |
+| └── *`810, Bind 1`* | `type = Targetstate` | Executes `Targetstate` routine. |
+| └── *`810`* | `type = targetlifeadd` | Executes `targetlifeadd` routine. |
+| └── *`810,`* | `type = width` | Executes `width` routine. |
+| └── *`810, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 1` |
+| └── *`810`* | `type = PlaySnd` | Plays sound asset: `200, 0` |
+| └── *`810`* | `type = PlaySnd` | Plays sound asset: `200, 1` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S5,3` |
+| └── *`0, HitAdd`* | `type = HitAdd` | Executes `HitAdd` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`810, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`810, State End`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 811`** | **Custom Move/State** | — |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`811, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| **`[Statedef 812`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = posset` | Executes `posset` routine. |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`812, 2`* | `type = ChangeAnim` | 5030 |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 813** |
+| **`[Statedef 813`** | **Custom Move/State** | — |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 814** |
+| **`[Statedef 814`** | **Custom Move/State** | — |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 0` |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 815`** | **Custom Move/State** | — |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| **`[Statedef 816`** | **Custom Move/State** | — |
+| └── *`811, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 1` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| **`[Statedef 819`** | **Custom Move/State** | — |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`810, Bind 1`* | `type = Targetstate` | Executes `Targetstate` routine. |
+| └── *`810,`* | `type = width` | Executes `width` routine. |
+| └── *`810, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 1` |
+| └── *`810`* | `type = PlaySnd` | Plays sound asset: `200, 0` |
+| └── *`810`* | `type = PlaySnd` | Plays sound asset: `200, 1` |
+| └── *`810`* | `type = targetlifeadd` | Executes `targetlifeadd` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S5,3` |
+| └── *`0, HitAdd`* | `type = HitAdd` | Executes `HitAdd` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`810, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`810, State End`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 820`** | **Custom Move/State** | — |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `801, 0` |
+| └── *`800, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`800, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`800, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 830`** | **Custom Move/State** | — |
+| └── *`810, Bind 1`* | `type = Targetstate` | Executes `Targetstate` routine. |
+| └── *`810, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 1` |
+| └── *`810`* | `type = PlaySnd` | Plays sound asset: `200, 1` |
+| └── *`810`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`830, Bind 1`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`620, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`810, State End`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 831`** | **Custom Move/State** | — |
+| └── *`831, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| **`[Statedef 840`** | **Custom Move/State** | — |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 841`** | **-** | — |
+| └── *`800, 1`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 850`** | **Custom Move/State** | — |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `850, 0` |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `800, 2` |
+| └── *`830, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `1, 1` |
+| └── *`830, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, PlayerPush`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`810, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 851`** | **Custom Move/State** | — |
+| └── *`0, PlayerPush`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`831, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| **`[Statedef 852`** | **Custom Move/State** | — |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`-1`* | `type = HitFallSet` | Executes `HitFallSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 853`** | **Custom Move/State** | — |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`-1`* | `type = HitFallSet` | Executes `HitFallSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 1` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 854`** | **Custom Move/State** | — |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`-1`* | `type = HitFallSet` | Executes `HitFallSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 1` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 871`** | **-** | — |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 0` |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`814, 3`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`813, 2`* | `type = selfState` | Executes `selfState` routine. |
+| └── *`813, 2`* | `type = selfState` | Executes `selfState` routine. |
+| **`[Statedef 900`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,0` |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`1055, Assert`* | `type = ReversalDef` | Executes `ReversalDef` routine. |
+| └── *`1055, Assert`* | `type = hitoverride` | Executes `hitoverride` routine. |
+| └── *`900,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`300, 3`* | `type = Changestate` | Redirects player to **State 0** |
+| **`[Statedef 901`** | **Custom Move/State** | — |
+| └── *`900,`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`900,`* | `type = playerpush` | Executes `playerpush` routine. |
+| └── *`203, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `900,2` |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `902,0+random%2` |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `102, 0` |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 3`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| **`[Statedef 902`** | **Custom Move/State** | — |
+| └── *`900,`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`203, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, Damage Scaling`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `900,2` |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `902,2` |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`200, 2`* | `type = posset` | Executes `posset` routine. |
+| └── *`200, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 3`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| **`[Statedef 905`** | **Custom Move/State** | — |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 0` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `400, 5` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `901, 0+random%2` |
+| └── *`1055, Assert`* | `type = ReversalDef` | Executes `ReversalDef` routine. |
+| └── *`1055, Assert`* | `type = hitoverride` | Executes `hitoverride` routine. |
+| └── *`900,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`300, 3`* | `type = Changestate` | Redirects player to **State 0** |
+| **`[Statedef 906`** | **Custom Move/State** | — |
+| └── *`900,`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`900,`* | `type = playerpush` | Executes `playerpush` routine. |
+| └── *`203, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `900,2` |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `902,0+random%2` |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `102, 0` |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 3`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| **`[Statedef 907`** | **Custom Move/State** | — |
+| └── *`900,`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`203, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, Damage Scaling`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `900,2` |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `902,2` |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`200, 2`* | `type = posset` | Executes `posset` routine. |
+| └── *`200, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`200, 3`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| **`[Statedef 910`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`800, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = width` | Executes `width` routine. |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,1` |
+| └── *`903,`* | `type = Pause` | Executes `Pause` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 911`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 1` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 2` |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 912`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`800, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = width` | Executes `width` routine. |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,1` |
+| └── *`903,`* | `type = Pause` | Executes `Pause` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 913`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 1` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 2` |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 920`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,0` |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`1055, Assert`* | `type = ReversalDef` | Executes `ReversalDef` routine. |
+| └── *`1055, Assert`* | `type = hitoverride` | Executes `hitoverride` routine. |
+| └── *`900,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`920,`* | `type = veladd` | Executes `veladd` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 925`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,0` |
+| └── *`215, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`1055, Assert`* | `type = ReversalDef` | Executes `ReversalDef` routine. |
+| └── *`1055, Assert`* | `type = hitoverride` | Executes `hitoverride` routine. |
+| └── *`900,`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`920,`* | `type = veladd` | Executes `veladd` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 926`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`800, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = width` | Executes `width` routine. |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,1` |
+| └── *`903,`* | `type = Pause` | Executes `Pause` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 927`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 1` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 2` |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,G`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 930`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`800, 2`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = width` | Executes `width` routine. |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S900,1` |
+| └── *`903,`* | `type = Pause` | Executes `Pause` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 931`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 1` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 2` |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,G`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 932`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`100, 1`* | `type = playsnd` | Plays sound asset: `0,2` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 1` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 2` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `902, 0+random%2` |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,G`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 6` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`903,`* | `type = Pause` | Executes `Pause` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 933`** | **Custom Move/State** | — |
+| └── *`800, 2`* | `type = turn` | Executes `turn` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 1` |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `900, 2` |
+| └── *`903,G`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`903,G`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`903,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 1000`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1000, 0` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1`* | `type = varset` | Executes `varset` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1001`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1000, 0` |
+| └── *`1`* | `type = varset` | Executes `varset` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1002`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1000, 0` |
+| └── *`1`* | `type = varset` | Executes `varset` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1008`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 8999** |
+| **`[Statedef 1010`** | **Custom Move/State** | — |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `1100,2` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `s0,5` |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`300, Var`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1011`** | **Custom Move/State** | — |
+| └── *`0, PlayerPush`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1300, 1`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S101,0` |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `1021,2` |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | I,A,H |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1012`** | **Custom Move/State** | — |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `1021,3+random%2` |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `0,5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S101,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`420, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`420, 3`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | I,A,H |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 11** |
+| **`[Statedef 1020`** | **Custom Move/State** | — |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1000, 0` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1000, 0` |
+| └── *`1`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 57** |
+| **`[Statedef 1021`** | **Custom Move/State** | — |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1000, 0` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 57** |
+| **`[Statedef 1022`** | **Custom Move/State** | — |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1000, 0` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 57** |
+| **`[Statedef 1100`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,2` |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1101`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,2` |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1102`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
+| └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,2` |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1200`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,3` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1200, 1` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1200, 0` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1201** |
+| **`[Statedef 1201`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S101,0` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`0, 300, 1`* | `type = changestate` | Redirects player to **State 0** |
+| **`[Statedef 1205`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1200, 1` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1200, 0` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,3` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1201** |
+| **`[Statedef 1206`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1400,2+random%2` |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1,1` |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 6061** |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 1207`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1400,2+random%2` |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1,1` |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 6061** |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 1210`** | **Custom Move/State** | — |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
+| └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `200,2` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1200, 0` |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, Damage Scaling`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`300, Var`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,3` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1201** |
+| **`[Statedef 1215`** | **Custom Move/State** | — |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`811, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| **`[Statedef 1225`** | **Custom Move/State** | — |
+| └── *`1300, 1`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `40, 0` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `0, 3` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1200, 2+random%2` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1200, 4+random%2` |
+| └── *`1300, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`1300, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = veladd` | Executes `veladd` routine. |
+| └── *`1300, 1`* | `type = changeanim` | Executes `changeanim` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`1300, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`1300, 1`* | `type = posset` | Executes `posset` routine. |
+| └── *`1300, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = changestate` | Redirects player to **State 0** |
+| **`[Statedef 1230`** | **Custom Move/State** | — |
+| └── *`1300, 1`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, Blink`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `3000, 0` |
+| └── *`1300, 1`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `40, 0` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `0, 3` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `0, 4` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1210, 0` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `1210, 1` |
+| └── *`1300, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1300, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = veladd` | Executes `veladd` routine. |
+| └── *`1300, 1`* | `type = changeanim` | Executes `changeanim` routine. |
+| └── *`201, 1`* | `type = HitDef` | Animation type: Light, Medium, Heavy, Back (def: Light) |
+| └── *`201, 1`* | `type = HitDef` | Animation type: Light, Medium, Heavy, Back (def: Light) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`1300, 1`* | `type = statetypeset` | Executes `statetypeset` routine. |
+| └── *`1300, 1`* | `type = posset` | Executes `posset` routine. |
+| └── *`1300, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`1300, 1`* | `type = changestate` | Redirects player to **State 0** |
+| **`[Statedef 1300`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1300,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 1301** |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 1301** |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1301`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1300,1` |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 1302** |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 1302** |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1302`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1300,2` |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1303`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 1304** |
+| **`[Statedef 1304`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 1` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 5120** |
+| **`[Statedef 1403`** | **-** | — |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`200, 3`* | `type = playsnd` | Plays sound asset: `1000,0+random%3` |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | I,A,H |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,ifelse(time<10,4,5)` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| **`[Statedef 1500`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1500,0+random%3` |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,2` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,9` |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1555`** | **Collapse** | — |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, HitVelSet`* | `type = HitVelSet` | Executes `HitVelSet` routine. |
+| └── *`0, VelMul`* | `type = VelMul` | Executes `VelMul` routine. |
+| └── *`a`* | `type = posset` | Executes `posset` routine. |
+| └── *`820, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`821, 3`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 1600`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1600,0+random%2` |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,9` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 1601`** | **Custom Move/State** | — |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`1, 3`* | `type = playsnd` | Plays sound asset: `902, 2` |
+| └── *`830, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `5, 4` |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`830, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `40, 0` |
+| └── *`830, Grab Sound`* | `type = PlaySnd` | Plays sound asset: `50, 0` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`900, target`* | `type = BindToTarget` | Executes `BindToTarget` routine. |
+| └── *`900, target`* | `type = BindToTarget` | Executes `BindToTarget` routine. |
+| └── *`0, SprPriority`* | `type = SprPriority` | Executes `SprPriority` routine. |
+| └── *`900, target`* | `type = BindToTarget` | Executes `BindToTarget` routine. |
+| └── *`900, target`* | `type = BindToTarget` | Executes `BindToTarget` routine. |
+| └── *`900, target`* | `type = BindToTarget` | Executes `BindToTarget` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PosAdd`* | `type = PosAdd` | Executes `PosAdd` routine. |
+| └── *`0, PosAdd`* | `type = PosAdd` | Executes `PosAdd` routine. |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, Width`* | `type = Width` | Executes `Width` routine. |
+| └── *`800, 2`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 1602`** | **-** | — |
+| └── *`0, PosSet`* | `type = Posset` | Executes `Posset` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PalFXWiz`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`0, SelfState`* | `type = SelfState` | Executes `SelfState` routine. |
+| **`[Statedef 1650`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S1600,0+random%2` |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,9` |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 3000`** | **Custom Move/State** | — |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3000, Super A`* | `type = SuperPause` | Executes `SuperPause` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S3001,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `0,5` |
+| └── *`1300, 1`* | `type = PlaySnd` | Plays sound asset: `400, 6` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`1300, 1`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 3001`** | **Custom Move/State** | — |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,2+random%4` |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,9` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S3001,1` |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 3002** |
+| **`[Statedef 3002`** | **Custom Move/State** | — |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,0` |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`811, 1`* | `type = Changestate` | Redirects player to **State 6061** |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3052,1` |
+| └── *`19001 BF`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, 1`* | `type = varset` | Executes `varset` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,9` |
+| └── *`0, VelAdd`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 52** |
+| **`[Statedef 3003`** | **-** | — |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`6808, Sparks`* | `type = explod` | Executes `explod` routine. |
+| └── *`6808, Sparks`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`170, 1`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, TargetFacing`* | `type = TargetFacing` | Executes `TargetFacing` routine. |
+| └── *`0, PosSet`* | `type = Posadd` | Executes `Posadd` routine. |
+| └── *`0, Posadd`* | `type = Posadd` | Executes `Posadd` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,3+random%3` |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 3004** |
+| **`[Statedef 3004`** | **-** | — |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`1300, 6`* | `type = ChangeState` | Redirects player to **State 3002** |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 3002** |
+| **`[Statedef 3006`** | **-** | — |
+| └── *`0, BindToRoot`* | `type = BindToRoot` | Executes `BindToRoot` routine. |
+| └── *`0, DestroySelf`* | `type = DestroySelf` | Executes `DestroySelf` routine. |
+| **`[Statedef 3007`** | **Custom Move/State** | — |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | S,A,C,L |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`814, ChangeState`* | `type = changestate` | Redirects player to **State 6050** |
+| **`[Statedef 3008`** | **-** | — |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | S,A,C,L |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`814, ChangeState`* | `type = changestate` | Redirects player to **State 6050** |
+| **`[Statedef 3011`** | **Custom Move/State** | — |
+| └── *`0, HitFallSet`* | `type = HitFallSet` | Executes `HitFallSet` routine. |
+| └── *`0,`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, HitVelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, HitVelSet`* | `type = Velmul` | Executes `Velmul` routine. |
+| └── *`0, HitVelSet`* | `type = posset` | Executes `posset` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, SelfState`* | `type = SelfState` | Executes `SelfState` routine. |
+| └── *`8999, State`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 3013`** | **Custom Move/State** | — |
+| └── *`811, 1`* | `type = velset` | Executes `velset` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`811, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`811, 1`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 3015`** | **Custom Move/State** | — |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`811, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PalFXWiz`* | `type = PalFX` | Executes `PalFX` routine. |
+| **`[Statedef 3050`** | **Custom Move/State** | — |
+| └── *`160,`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`3000, Super A`* | `type = SuperPause` | Executes `SuperPause` routine. |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,5` |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 3051** |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`0, TargetBind`* | `type = TargetBind` | Executes `TargetBind` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S3050,1` |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 3052** |
+| └── *`200, 3`* | `type = null` | ChangeState |
+| **`[Statedef 3051`** | **Custom Move/State** | — |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 3052** |
+| **`[Statedef 3052`** | **Custom Move/State** | — |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`202, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`160,`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, 1`* | `type = varset` | Executes `varset` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `400,10` |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3052,1` |
+| └── *`19001 BF`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 3052`** | **Custom Move/State** | — |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S3050,0` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,11` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,13` |
+| └── *`0, StateTypeSet`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, PlayerPush`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Damage Scaling`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S50,1` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S102,0` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, 1`* | `type = varset` | Executes `varset` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3052,1` |
+| └── *`19001 BF`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S40,0` |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 3053`** | **Custom Move/State** | — |
+| └── *`814,`* | `type = changeanim` | Executes `changeanim` routine. |
+| └── *`814,1`* | `type = posset` | Executes `posset` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 3070`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 3071** |
+| **`[Statedef 3071`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = null` | screenbound |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 6050** |
+| **`[Statedef 3900`** | **Astral Heat** | — |
+| └── *`-2`* | `type = varset` | Executes `varset` routine. |
+| └── *`1350, End`* | `type = varset` | Executes `varset` routine. |
+| └── *`1350, End`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000,`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S8005,4` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,5` |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `0,5` |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3900,0` |
+| └── *`0,Cutin`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0,Cutin`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`3000, Super A`* | `type = SuperPause` | Executes `SuperPause` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`3000, Super D`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0,Text`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`3000, 6`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`3000, 7`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 3901`** | **Custom Move/State** | — |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`-2`* | `type = varset` | Executes `varset` routine. |
+| └── *`-2`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000,`* | `type = varset` | Executes `varset` routine. |
+| └── *`3000, 7`* | `type = varset` | Executes `varset` routine. |
+| └── *`3000, 7`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S0,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S3050,1` |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`201, 1`* | `type = HitDef` | Hit/Miss/Dodge type (Def: Hit) |
+| └── *`0, Helper`* | `type = Helper` | p2,front,back,left,right |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3052,1` |
+| └── *`19001 BF`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,5` |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `400,10` |
+| └── *`3000, 7`* | `type = varset` | Executes `varset` routine. |
+| └── *`3000, 7`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,7` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,8` |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`0, AssertSpecial`* | `type = AssertSpecial` | Executes `AssertSpecial` routine. |
+| └── *`7005,`* | `type = bgpalfx` | Executes `bgpalfx` routine. |
+| └── *`7005,`* | `type = pause` | Executes `pause` routine. |
+| └── *`7005`* | `type = playsnd` | Plays sound asset: `7005, 1` |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3900,1` |
+| └── *`0,Cutin`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0,Cutin`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`1000, 7`* | `type = targetlifeadd` | Executes `targetlifeadd` routine. |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`195, 1`* | `type = changestate` | Redirects player to **State 3902** |
+| **`[Statedef 3902`** | **Custom Move/State** | — |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S5,8+random%3` |
+| └── *`0, HitAdd`* | `type = HitAdd` | Executes `HitAdd` routine. |
+| └── *`0, TargetState`* | `type = TargetState` | Executes `TargetState` routine. |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`7005,`* | `type = pause` | Executes `pause` routine. |
+| └── *`7005`* | `type = playsnd` | Plays sound asset: `7005, 1` |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1000, 7`* | `type = targetlifeadd` | Executes `targetlifeadd` routine. |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`1000, 7`* | `type = ChangeState` | Redirects player to **State 3903** |
+| **`[Statedef 3903`** | **Custom Move/State** | — |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`195, 1`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,9` |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1000, 7`* | `type = targetlifeadd` | Executes `targetlifeadd` routine. |
+| └── *`7005,`* | `type = pause` | Executes `pause` routine. |
+| └── *`7005`* | `type = playsnd` | Plays sound asset: `7005, 1` |
+| └── *`0, ChangeState`* | `type = ChangeState` | Redirects player to **State 3951** |
+| **`[Statedef 3910`** | **Custom Move/State** | — |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| **`[Statedef 3911`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 3912** |
+| **`[Statedef 3912`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 0` |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 3915`** | **Custom Move/State** | — |
+| └── *`811, 1`* | `type = posset` | Executes `posset` routine. |
+| └── *`811, 1`* | `type = posset` | Executes `posset` routine. |
+| └── *`811, 1`* | `type = turn` | Executes `turn` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| **`[Statedef 3916`** | **Custom Move/State** | — |
+| └── *`811, 1`* | `type = posset` | Executes `posset` routine. |
+| └── *`0, PalFXWiz`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`811, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| **`[Statedef 3920`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`1403,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1403,1`* | `type = posset` | Executes `posset` routine. |
+| └── *`1403,1`* | `type = posset` | Executes `posset` routine. |
+| └── *`1403,1`* | `type = posset` | Executes `posset` routine. |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`1403,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1403,1`* | `type = changestate` | Redirects player to **State 5050** |
+| └── *`1403,1`* | `type = changestate` | Redirects player to **State 5150** |
+| **`[Statedef 3951`** | **Custom Move/State** | — |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`3000, 7`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`1200, 6`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`1200, 6`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`1200, 6`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`4105, 1`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`4105, 1`* | `type = posset` | Executes `posset` routine. |
+| └── *`3000, Super D`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1200, 4`* | `type = ChangeState` | Redirects player to **State 196** |
+| **`[Statedef 3995`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`0, Turn`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 3996** |
+| **`[Statedef 3996`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`0, ScreenBound`* | `type = ScreenBound` | Executes `ScreenBound` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 3997** |
+| **`[Statedef 3997`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 0` |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 3998`** | **Zero Gravity II** | — |
+| └── *`3999`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`3999`* | `type = veladd` | Executes `veladd` routine. |
+| **`[Statedef 3999`** | **Zero Gravity** | — |
+| └── *`3999`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`3999`* | `type = veladd` | Executes `veladd` routine. |
+| └── *`3999`* | `type = velset` | Executes `velset` routine. |
+| **`[Statedef 4000`** | **Exceed Accel** | — |
+| └── *`1,`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`8000, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`1,`* | `type = width` | Executes `width` routine. |
+| └── *`210, 2`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, 2`* | `type = PlaySnd` | Plays sound asset: `0, 5` |
+| └── *`211, 5`* | `type = ChangeState` | Redirects player to **State 4001** |
+| └── *`-2`* | `type = varset` | Executes `varset` routine. |
+| └── *`211, 5`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 4001`** | **Exceed Accel Initialize** | — |
+| └── *`1,`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`1,`* | `type = targetbind` | Executes `targetbind` routine. |
+| └── *`1,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`3007,`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`211, 5`* | `type = changestate` | Redirects player to **State 4100** |
+| └── *`211, 5`* | `type = changestate` | Redirects player to **State 4200** |
+| **`[Statedef 4002`** | **Exceed Accel Custom State** | — |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, HitFallSet`* | `type = HitFallSet` | Executes `HitFallSet` routine. |
+| └── *`0,`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, HitVelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, HitVelSet`* | `type = Velmul` | Executes `Velmul` routine. |
+| └── *`0, HitVelSet`* | `type = posset` | Executes `posset` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, SelfState`* | `type = SelfState` | Executes `SelfState` routine. |
+| └── *`8999, State`* | `type = null` | selfstate |
+| **`[Statedef 4050`** | **Custom Move/State** | — |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, PosSet`* | `type = velSet` | Executes `velSet` routine. |
+| └── *`0`* | `type = changeanim` | Executes `changeanim` routine. |
+| └── *`0`* | `type = changeanim` | Executes `changeanim` routine. |
+| └── *`0, HitVelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 4100`** | **Custom Move/State** | — |
+| └── *`200, 3`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000,`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,6` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,7` |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, HitAdd`* | `type = HitAdd` | Executes `HitAdd` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `5,8+random%3` |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3052,1` |
+| └── *`19001 BF`* | `type = explod` | Executes `explod` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 4200`** | **Custom Move/State** | — |
+| └── *`200, 3`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000,`* | `type = varset` | Executes `varset` routine. |
+| └── *`0, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,5` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,6` |
+| └── *`0, PlaySnd`* | `type = PlaySnd` | Plays sound asset: `S400,7` |
+| └── *`3052, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, HitAdd`* | `type = HitAdd` | Executes `HitAdd` routine. |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`0, TargetLifeAdd`* | `type = TargetLifeAdd` | Executes `TargetLifeAdd` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `5,8+random%3` |
+| └── *`8000,`* | `type = targetstate` | Executes `targetstate` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`0, EnvShake`* | `type = EnvShake` | Executes `EnvShake` routine. |
+| └── *`195, 1`* | `type = playsnd` | Plays sound asset: `3052,1` |
+| └── *`19001 BF`* | `type = explod` | Executes `explod` routine. |
+| └── *`200, 3`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 5550`** | **Collapse** | — |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, HitVelSet`* | `type = HitVelSet` | Executes `HitVelSet` routine. |
+| └── *`0, VelMul`* | `type = VelMul` | Executes `VelMul` routine. |
+| └── *`a`* | `type = posset` | Executes `posset` routine. |
+| └── *`820, 1`* | `type = ChangeAnim2` | Executes `ChangeAnim2` routine. |
+| └── *`1`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`821, 3`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5800`** | **Custom Move/State** | — |
+| └── *`1403,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1403, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1403, 3`* | `type = ChangeState` | Redirects player to **State 5801** |
+| └── *`1403, 3`* | `type = screenbound` | Executes `screenbound` routine. |
+| **`[Statedef 5801`** | **Custom Move/State** | — |
+| └── *`1403, 3`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`1404,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1404,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1404, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1404, 2`* | `type = ChangeState` | Redirects player to **State 5802** |
+| **`[Statedef 5802`** | **Custom Move/State** | — |
+| └── *`230, 1`* | `type = envshake` | Executes `envshake` routine. |
+| └── *`1403, 3`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`1405, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`1405,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1405,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1405,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`1405, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`1405, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`1405, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5812`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`812, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 5813** |
+| **`[Statedef 5813`** | **Custom Move/State** | — |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State ifelse(enemy,var(27)=0,5814,5815)** |
+| **`[Statedef 5814`** | **Custom Move/State** | — |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5815`** | **Custom Move/State** | — |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5820`** | **Custom Move/State** | — |
+| └── *`1403,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1403,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1403, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1403, 3`* | `type = ChangeState` | Redirects player to **State 5821** |
+| **`[Statedef 5821`** | **Custom Move/State** | — |
+| └── *`1404,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1404,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`1404,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1404, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`1404, 2`* | `type = ChangeState` | Redirects player to **State 5822** |
+| **`[Statedef 5822`** | **Custom Move/State** | — |
+| └── *`1405, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 0` |
+| └── *`1405,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`1405,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`1405,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1405, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`1405, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`1405, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5825`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`812, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 5826** |
+| **`[Statedef 5826`** | **Custom Move/State** | — |
+| └── *`812, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 5827** |
+| **`[Statedef 5827`** | **Custom Move/State** | — |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5832`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`812, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 5833** |
+| **`[Statedef 5833`** | **Custom Move/State** | — |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 5834** |
+| **`[Statedef 5834`** | **Custom Move/State** | — |
+| └── *`814,1`* | `type = posset` | Executes `posset` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5836`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`831, 1`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`812, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 5837** |
+| **`[Statedef 5837`** | **Custom Move/State** | — |
+| └── *`831, 1`* | `type = screenbound` | Executes `screenbound` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 5838** |
+| **`[Statedef 5838`** | **Custom Move/State** | — |
+| └── *`814,`* | `type = changeanim` | Executes `changeanim` routine. |
+| └── *`814,1`* | `type = posset` | Executes `posset` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5842`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`812, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 5843** |
+| **`[Statedef 5843`** | **Custom Move/State** | — |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 5844** |
+| **`[Statedef 5844`** | **Custom Move/State** | — |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 0` |
+| └── *`814,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`814,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`814,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 3`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5846`** | **Custom Move/State** | — |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`812, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 5847** |
+| **`[Statedef 5847`** | **Custom Move/State** | — |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`813,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`-1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`0, VelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 2` |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`814,`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5870`** | **Custom Move/State** | — |
+| └── *`3000,`* | `type = null` | screenbound |
+| └── *`812,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`812,`* | `type = PlayerPush` | Executes `PlayerPush` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`812, 3`* | `type = ChangeState` | Redirects player to **State 5871** |
+| **`[Statedef 5871`** | **Custom Move/State** | — |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`813,1`* | `type = Velset` | Executes `Velset` routine. |
+| └── *`813,1`* | `type = Veladd` | Executes `Veladd` routine. |
+| └── *`814, 4`* | `type = Posset` | Executes `Posset` routine. |
+| └── *`814, 4`* | `type = velset` | Executes `velset` routine. |
+| └── *`813, 2`* | `type = ChangeState` | Redirects player to **State 5872** |
+| **`[Statedef 5872`** | **Custom Move/State** | — |
+| └── *`814, 4`* | `type = Posset` | Executes `Posset` routine. |
+| └── *`814, 4`* | `type = velset` | Executes `velset` routine. |
+| └── *`1200, 6`* | `type = explod` | Executes `explod` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 2`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`814, 4`* | `type = PlaySnd` | Plays sound asset: `F7, 1` |
+| └── *`814, ChangeState`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 5970`** | **Nep Heart's Burst Buffer** | — |
+| └── *`5970, Invuln`* | `type = nothitby` | Executes `nothitby` routine. |
+| └── *`5970, Burst`* | `type = Varset` | Executes `Varset` routine. |
+| └── *`5970, Burst`* | `type = Varset` | Executes `Varset` routine. |
+| └── *`5970, End`* | `type = destroyself` | Executes `destroyself` routine. |
+| **`[Statedef 6060`** | **Cancel Stand** | — |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`6060, PosSet`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`6060`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`6060`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`6060`* | `type = null` | poweradd |
+| └── *`6060`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`6060, Cancel SFX`* | `type = PlaySnd` | Plays sound asset: `6060, 0` |
+| └── *`230, 1`* | `type = stopSnd` | Executes `stopSnd` routine. |
+| └── *`1200, 6`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`1200, 6`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`6060, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`6060, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`6060, Effect`* | `type = null` | PalFX |
+| └── *`6060, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`6060`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`6060, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`6060, ChangeAnim`* | `type = Changestate` | Redirects player to **State 100** |
+| └── *`6060, ChangeAnim`* | `type = Changestate` | Redirects player to **State 105** |
+| └── *`6060, DestroySelf`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 6061`** | **Cancel air** | — |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`0, Explod`* | `type = removeExplod` | Executes `removeExplod` routine. |
+| └── *`6061, PosSet`* | `type = null` | PosSet |
+| └── *`6061`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`6061`* | `type = poweradd` | Executes `poweradd` routine. |
+| └── *`6060`* | `type = null` | poweradd |
+| └── *`6061`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`6061, Cancel SFX`* | `type = PlaySnd` | Plays sound asset: `6060, 0` |
+| └── *`230, 1`* | `type = stopSnd` | Executes `stopSnd` routine. |
+| └── *`1200, 6`* | `type = removeexplod` | Executes `removeexplod` routine. |
+| └── *`6061, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`6061, Effect`* | `type = PalFX` | Executes `PalFX` routine. |
+| └── *`6061, Effect`* | `type = null` | PalFX |
+| └── *`6061, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0, RemoveExplod`* | `type = RemoveExplod` | Executes `RemoveExplod` routine. |
+| └── *`6061, ChangeAnim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`6061, ChangeAnim`* | `type = Changestate` | Redirects player to **State 102** |
+| └── *`6061, ChangeAnim`* | `type = Changestate` | Redirects player to **State 103** |
+| └── *`6061, ChangeAnim`* | `type = Changestate` | Redirects player to **State 53** |
+| └── *`6061, DestroySelf`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 8000`** | **Burst** | — |
+| └── *`8000,`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000,`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`8000`* | `type = notHitBy` | Executes `notHitBy` routine. |
+| └── *`8000`* | `type = posset` | Executes `posset` routine. |
+| └── *`8000,`* | `type = palfx` | Executes `palfx` routine. |
+| └── *`8000, VarSet`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`8000, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`8000, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`8000, PosFreeze`* | `type = PosFreeze` | Executes `PosFreeze` routine. |
+| └── *`8000, PlaySnd`* | `type = null` | PlaySnd |
+| └── *`9000, 1`* | `type = PlaySnd` | Plays sound asset: `s8005, 0` |
+| └── *`8000, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`9000, ChangeState`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 8050`** | **Ultra Burst** | — |
+| └── *`0,Cutin`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`3000, Super A`* | `type = SuperPause` | Executes `SuperPause` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `3000, 2` |
+| └── *`9000, 1`* | `type = PlaySnd` | Plays sound asset: `s8005, 0` |
+| └── *`8000`* | `type = notHitBy` | Executes `notHitBy` routine. |
+| └── *`8000`* | `type = posset` | Executes `posset` routine. |
+| └── *`8000,`* | `type = null` | bgpalfx |
+| └── *`8000,`* | `type = palfx` | Executes `palfx` routine. |
+| └── *`8000, VarSet`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`8000, NotHitBy`* | `type = NotHitBy` | Executes `NotHitBy` routine. |
+| └── *`8000, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
+| └── *`200, Powerup start`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000, PosFreeze`* | `type = PosFreeze` | Executes `PosFreeze` routine. |
+| └── *`8000, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`8000, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`9000, ChangeState`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 8060`** | **Ultra Guard Cancel** | — |
+| └── *`0,Cutin`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`0`* | `type = modifyexplod` | Executes `modifyexplod` routine. |
+| └── *`3000, Super A`* | `type = SuperPause` | Executes `SuperPause` routine. |
+| └── *`1,`* | `type = PlaySnd` | Plays sound asset: `3000, 2` |
+| └── *`8000`* | `type = notHitBy` | Executes `notHitBy` routine. |
+| └── *`8000`* | `type = posset` | Executes `posset` routine. |
+| └── *`8000,`* | `type = null` | bgpalfx |
+| └── *`8000,`* | `type = palfx` | Executes `palfx` routine. |
+| └── *`8000, VarSet`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`200, Powerup start`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000, PosFreeze`* | `type = PosFreeze` | Executes `PosFreeze` routine. |
+| └── *`8000, Effect`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`-2`* | `type = Helper` | Executes `Helper` routine. |
+| └── *`9000, ChangeState`* | `type = ChangeState` | Redirects player to **State 51** |
+| **`[Statedef 8997`** | **Force Standing Gethit (High)** | — |
+| └── *`0, HitVelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, HitVelSet`* | `type = posset` | Executes `posset` routine. |
+| └── *`0, SelfState`* | `type = SelfState` | Executes `SelfState` routine. |
+| └── *`8999, State`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 8998`** | **Force Standing Gethit (Low)** | — |
+| └── *`0, HitVelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, HitVelSet`* | `type = posset` | Executes `posset` routine. |
+| └── *`0, SelfState`* | `type = SelfState` | Executes `SelfState` routine. |
+| └── *`8999, State`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 8999`** | **Stagger** | — |
+| └── *`0, HitFallSet`* | `type = HitFallSet` | Executes `HitFallSet` routine. |
+| └── *`0,`* | `type = Turn` | Executes `Turn` routine. |
+| └── *`0, HitVelSet`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`0, HitVelSet`* | `type = Velmul` | Executes `Velmul` routine. |
+| └── *`0, HitVelSet`* | `type = posset` | Executes `posset` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`8999, Anim`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`0, SelfState`* | `type = SelfState` | Executes `SelfState` routine. |
+| └── *`8999, State`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`8999, State`* | `type = selfstate` | Executes `selfstate` routine. |
+| **`[Statedef 9000`** | **Detect Attribute** | — |
+| └── *`8000, 0`* | `type = Null` | Executes `Null` routine. |
+| └── *`8000, 1`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`8000, 2`* | `type = Null` | Executes `Null` routine. |
+| └── *`8000 2`* | `type = null` | Executes `null` routine. |
+| └── *`8000, Varset`* | `type = varset` | Executes `varset` routine. |
+| └── *`8000, Varset`* | `type = varset` | Executes `varset` routine. |
+
+***
+[<-Back to Wiki Home](Home)
