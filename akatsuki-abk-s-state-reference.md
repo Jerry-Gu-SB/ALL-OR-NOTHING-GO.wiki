@@ -21,13 +21,6 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1010`** | **6Z** | — |
-| └── *`1010, Combovar`* | `type = VarRandom` | Executes `VarRandom` routine. |
-| └── *`1010, Combovar`* | `type = VarSet` | Executes `VarSet` routine. |
-| └── *`1010, Combovar`* | `type = VarSet` | Executes `VarSet` routine. |
-| └── *`1010, Combovar2`* | `type = Varset` | Executes `Varset` routine. |
-| └── *`1010, Combovar3`* | `type = VarRandom` | Executes `VarRandom` routine. |
-| └── *`1010, Combovar4`* | `type = Varset` | Executes `Varset` routine. |
-| └── *`1010, Combovar5`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
 | └── *`-2, Width`* | `type = Width` | Executes `Width` routine. |
@@ -154,11 +147,6 @@
 | └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1200`** | **214X** | — |
-| └── *`1300, Combovar`* | `type = null` | Executes `null` routine. |
-| └── *`1300, Combovar2`* | `type = null` | Executes `null` routine. |
-| └── *`1300, Combovar3`* | `type = Varset` | Executes `Varset` routine. |
-| └── *`1300, Combovar4`* | `type = Varset` | Executes `Varset` routine. |
-| └── *`1300, Combovar5`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, Width`* | `type = Width` | Executes `Width` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
@@ -180,12 +168,8 @@
 | └── *`-2, PosY0`* | `type = PosSet` | Executes `PosSet` routine. |
 | └── *`-2, Snd`* | `type = PlaySnd` | Plays sound asset: `10, 0` |
 | └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
-| └── *`1301, Combovar`* | `type = Varset` | Executes `Varset` routine. |
-| └── *`1301, Combovar2`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1210`** | **214Y** | — |
-| └── *`1310, Combovar`* | `type = Varset` | Executes `Varset` routine. |
-| └── *`1310, Combovar`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, Width`* | `type = Width` | Executes `Width` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
@@ -215,8 +199,6 @@
 | └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1220`** | **214Z** | — |
-| └── *`1300, Combovar5`* | `type = Varset` | Executes `Varset` routine. |
-| └── *`1320, Combovar`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, Width`* | `type = Width` | Executes `Width` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
@@ -291,7 +273,6 @@
 | └── *`-2, CH`* | `type = TargetState` | Executes `TargetState` routine. |
 | └── *`-2, ChangeState`* | `type = ChangeState` | Redirects player to **State 1251** |
 | **`[Statedef 1251`** | **Custom Move/State** | — |
-| └── *`1310, Combovar`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, Vel0`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`-2, PosY0`* | `type = PosSet` | Executes `PosSet` routine. |
@@ -299,7 +280,6 @@
 | └── *`-2, Explod`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 1260`** | **J214Z** | — |
-| └── *`1360, Combovar`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, Width`* | `type = Width` | Executes `Width` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
