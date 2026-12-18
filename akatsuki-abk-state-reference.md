@@ -12,12 +12,38 @@
 | └── *`0, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`0, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 5050** (*ĂȂꍇXe[g5050*) |
 | └── *`0, wp[`* | `type = DestroySelf` | Executes `DestroySelf` routine. |
-| **`[Statedef 20`** | **OiE** | — |
-| └── *`20, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
-| └── *`20, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
+| **`[Statedef 19`** | **OiE** | — |
+| └── *`19, AjύX`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`19, AjύX`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`19, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`19, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`19,`* | `type = PlaySnd` | Plays sound asset: `10, 0` |
+| └── *`19, 5`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 20`** | **Custom Move/State** | — |
 | └── *`20, AjύX`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
 | └── *`20, AjύX`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`20, 0`* | `type = ChangeState` | Redirects player to **State 0** |
+| └── *`20, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`20, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`20,`* | `type = PlaySnd` | Plays sound asset: `10, 0` |
+| └── *`20, 5`* | `type = ChangeState` | Redirects player to **State 0** |
+| **`[Statedef 39`** | **AI Jump Start** | — |
+| └── *`39, 1`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`39, 2`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`39, 3`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`20, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`39, 4`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`39, 5`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`39, 6`* | `type = ChangeState` | Redirects player to **State 50** |
+| **`[Statedef 40`** | **Jump Start** | — |
+| └── *`40, 1`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`40, 2`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`40, 3`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`40, 0`* | `type = ChangeState` | Redirects player to **State 0** |
+| └── *`20, 4`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`40, 4`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`40, 5`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`40, 6`* | `type = ChangeState` | Redirects player to **State 50** |
 | **`[Statedef 45`** | **E{Iɒnł̃WvƂقړłB** | — |
 | └── *`-2, AssertSpecial`* | `type = AssertSpecial` | Executes `AssertSpecial` routine. |
 | └── *`45, Explod`* | `type = Explod` | Executes `Explod` routine. |
@@ -45,7 +71,15 @@
 | └── *`52, ϐݒ`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`52, ϐݒ`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`52, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 0** |
-| **`[Statedef 100`** | **tgXebv** | — |
+| **`[Statedef 99`** | **tgXebv** | — |
+| └── *`99, ύX`* | `type = StatetypeSet` | Executes `StatetypeSet` routine. |
+| └── *`99, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`99, d`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`-2, Sound`* | `type = PlaySnd` | Plays sound asset: `10, 0` |
+| └── *`100, Explod`* | `type = Explod` | Executes `Explod` routine. |
+| └── *`99, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 101** |
+| **`[Statedef 100`** | **Custom Move/State** | — |
+| └── *`100, AI`* | `type = Changestate` | Redirects player to **State 0** |
 | └── *`100, ύX`* | `type = StatetypeSet` | Executes `StatetypeSet` routine. |
 | └── *`100, ړx`* | `type = VelSet` | Executes `VelSet` routine. |
 | └── *`100, d`* | `type = VelAdd` | Executes `VelAdd` routine. |
@@ -63,25 +97,86 @@
 | └── *`-2, Sound`* | `type = PlaySnd` | Plays sound asset: `3, 4` |
 | └── *`100, Explod`* | `type = Explod` | Executes `Explod` routine. |
 | └── *`-2, ɖ߂`* | `type = Changestate` | Redirects player to **State 0** |
+| **`[Statedef 120`** | **GUARD (start)** | — |
+| └── *`120, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`120, 2`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`120, 3`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`120, 4`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`120, Hi to Lo`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`120, Lo to Hi`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`120, 5`* | `type = ChangeState` | Redirects player to **State 130 + (statetype = C) + (statetype = A)*2** |
+| └── *`120, Stop Guarding`* | `type = ChangeState` | Redirects player to **State 140** |
+| **`[Statedef 130`** | **STAND GUARD (guarding)** | — |
+| └── *`130, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`130, Hi to Lo`* | `type = ChangeState` | Executes `ChangeState` routine. |
+| └── *`130, Stop Guarding`* | `type = ChangeState` | Redirects player to **State 140** |
+| **`[Statedef 131`** | **CROUCH GUARD (guarding)** | — |
+| └── *`131, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`131, Lo to Hi`* | `type = ChangeState` | Executes `ChangeState` routine. |
+| └── *`131, Stop Guarding`* | `type = ChangeState` | Redirects player to **State 140** |
+| **`[Statedef 132`** | **AIR GUARD (guarding)** | — |
+| └── *`132, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`132, 2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`132, 3`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`132, 4`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`132, 5`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`155, 6`* | `type = ChangeState` | Redirects player to **State 130** |
+| └── *`155, 6`* | `type = ChangeState` | Redirects player to **State 130** |
+| └── *`155, 6`* | `type = ChangeState` | Redirects player to **State 131** |
+| └── *`132, 7`* | `type = ChangeState` | Redirects player to **State 52** |
+| └── *`132, Stop Guarding`* | `type = ChangeState` | Redirects player to **State 140** |
+| **`[Statedef 140`** | **GUARD (end)** | — |
+| └── *`140, 1`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
+| └── *`140, 2`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`140, 3`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`140, 4`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`140, Hi to Lo`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`140, Lo to Hi`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
 | **`[Statedef 150`** | **K[hiqbgdj** | — |
 | └── *`-2,AK[h␳`* | `type = VarAdd` | Executes `VarAdd` routine. |
 | └── *`150, AjύX`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
-| └── *`150, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 151+ 2*(command = "holddown")** |
+| └── *`150, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 151 + 2*ifelse((var(59) <= 0),(command = "holddown"),0)** |
 | └── *`150, ԕύX`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
 | └── *`150, ԕύX`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
 | └── *`150, Rg[̐U`* | `type = ForceFeedback` | Executes `ForceFeedback` routine. |
+| **`[Statedef 151`** | **SGUARDHIT2 (knocked back)** | — |
+| └── *`151, 1`* | `type = HitVelSet` | Executes `HitVelSet` routine. |
+| └── *`151, 2`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`151, 3`* | `type = CtrlSet` | Executes `CtrlSet` routine. |
+| └── *`151, Hi to Lo`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`151, Lo to Hi`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`151, 4`* | `type = ChangeState` | Redirects player to **State 130** |
 | **`[Statedef 152`** | **Ⴊ݃K[hiqbgdj** | — |
 | └── *`-2,AK[h␳`* | `type = VarAdd` | Executes `VarAdd` routine. |
 | └── *`152, AjύX`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
-| └── *`152, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 151+ 2*(command = "holddown")** |
+| └── *`152, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 151 + 2*ifelse((var(59) <= 0),(command = "holddown"),1)** |
 | └── *`152, ԕύX`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
 | └── *`152, ԕύX`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
 | └── *`152, Rg[̐U`* | `type = ForceFeedback` | Executes `ForceFeedback` routine. |
+| **`[Statedef 153`** | **CGUARDHIT2 (knocked back)** | — |
+| └── *`153, 1`* | `type = HitVelSet` | Executes `HitVelSet` routine. |
+| └── *`153, 2`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`153, 3`* | `type = CtrlSet` | Executes `CtrlSet` routine. |
+| └── *`153, Hi to Lo`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`153, Lo to Hi`* | `type = StateTypeSet` | Executes `StateTypeSet` routine. |
+| └── *`153, 4`* | `type = ChangeState` | Redirects player to **State 131** |
 | **`[Statedef 154`** | **󒆃K[hiqbgdj** | — |
 | └── *`-2,AK[h␳`* | `type = VarAdd` | Executes `VarAdd` routine. |
 | └── *`154, AjύX`* | `type = ChangeAnim` | Executes `ChangeAnim` routine. |
 | └── *`154, Xe[gύX`* | `type = ChangeState` | Redirects player to **State 155** (*AGUARDHIT2*) |
 | └── *`154, Rg[̐U`* | `type = ForceFeedback` | Executes `ForceFeedback` routine. |
+| **`[Statedef 155`** | **AGUARDHIT2 (knocked away)** | — |
+| └── *`helpersucks`* | `type = destroyself` | Executes `destroyself` routine. |
+| └── *`155, 1`* | `type = HitVelSet` | Executes `HitVelSet` routine. |
+| └── *`155, 2`* | `type = VelAdd` | Executes `VelAdd` routine. |
+| └── *`155, 3`* | `type = CtrlSet` | Executes `CtrlSet` routine. |
+| └── *`155, 4`* | `type = VarSet` | Executes `VarSet` routine. |
+| └── *`155, 5`* | `type = VelSet` | Executes `VelSet` routine. |
+| └── *`155, 6`* | `type = PosSet` | Executes `PosSet` routine. |
+| └── *`155, 6`* | `type = ChangeState` | Redirects player to **State 130** |
+| └── *`155, 6`* | `type = ChangeState` | Redirects player to **State 130** |
+| └── *`155, 6`* | `type = ChangeState` | Redirects player to **State 131** |
+| └── *`155, 7`* | `type = ChangeState` | Redirects player to **State 52** |
 | **`[Statedef 170`** | **^CI[o[ij** | — |
 | └── *`-2, Voice`* | `type = PlaySnd` | Plays sound asset: `5000, 0` |
 | **`[Statedef 180`** | **|[Yicommon1.cnsɂ͖ǁARXe[gj** | — |
@@ -218,6 +313,81 @@
 | └── *`-2, Velset`* | `type = Velset` | Executes `Velset` routine. |
 | └── *`-2, grv`* | `type = VelAdd` | Executes `VelAdd` routine. |
 | └── *`-2, SelfState`* | `type = SelfState` | Executes `SelfState` routine. |
+| **`[Statedef 10000`** | **AINpwp[** | — |
+| └── *`10000,ԈႢŖ{̂痧ֈڍs`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`10000,vC[`* | `type = varset` | Executes `varset` routine. |
+| └── *`10000,`* | `type = DestroySelf` | Executes `DestroySelf` routine. |
+| └── *`10000,vC[`* | `type = parentvarset` | Executes `parentvarset` routine. |
+| └── *`10000,׸ON`* | `type = varset` | Executes `varset` routine. |
+| **`[Statedef 50000`** | **Custom Move/State** | — |
+| └── *`10000,ԈႢŖ{̂痧ֈڍs`* | `type = selfstate` | Executes `selfstate` routine. |
+| └── *`30000, Hidden Level`* | `type = parentvarset` | Executes `parentvarset` routine. |
+| └── *`30000`* | `type = assertspecial` | Executes `assertspecial` routine. |
+| └── *`30000`* | `type = Nothitby` | Executes `Nothitby` routine. |
+| └── *`30000`* | `type = posset` | Executes `posset` routine. |
+| └── *`30000`* | `type = turn` | Executes `turn` routine. |
+| └── *`-3, guardvar1`* | `type = varset` | Executes `varset` routine. |
+| └── *`-3, guardvar2`* | `type = varset` | Executes `varset` routine. |
+| └── *`-3, guardvar3`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`-3, guardvar3`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`-3, guardvar4`* | `type = parentvarset` | Executes `parentvarset` routine. |
+| └── *`-3, guardvar5`* | `type = varset` | Executes `varset` routine. |
+| └── *`-3, guardvar6`* | `type = varset` | Executes `varset` routine. |
+| └── *`-3, guardvar7`* | `type = varset` | Executes `varset` routine. |
+| └── *`-3, guardvar8`* | `type = varset` | Executes `varset` routine. |
+| └── *`-3, guardvar9`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`-3, guardvar10`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`-3, guardvar11`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = helper` | Executes `helper` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| **`[Statedef 50010`** | **Custom Move/State** | — |
+| └── *`30000`* | `type = varset` | Executes `varset` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = varadd` | Executes `varadd` routine. |
+| └── *`30000`* | `type = parentvarset` | Executes `parentvarset` routine. |
+| └── *`30000`* | `type = destroyself` | Executes `destroyself` routine. |
 
 ***
 [<-Back to Wiki Home](Home)

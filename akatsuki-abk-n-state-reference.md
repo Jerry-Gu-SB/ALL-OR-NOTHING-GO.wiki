@@ -6,6 +6,7 @@
 | State Number | Name / Input | Additional Notes |
 | :--- | :--- | :--- |
 | **`[Statedef 200`** | **5X-1** | — |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -14,6 +15,7 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 201`** | **5X-2** | — |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -22,6 +24,8 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 210`** | **5Y** | — |
+| └── *`215, Combovar`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -30,6 +34,7 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 215`** | **5Y** | — |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -38,6 +43,7 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 220`** | **5Z** | — |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -46,6 +52,7 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 225`** | **5Z** | — |
+| └── *`1320, Combovar`* | `type = Varset` | Executes `Varset` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
 | └── *`-2, Snd`* | `type = PlaySnd` | Plays sound asset: `0, 2` |
@@ -54,6 +61,7 @@
 | └── *`-2, CH`* | `type = TargetState` | Executes `TargetState` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 0** |
 | **`[Statedef 400`** | **2X-1** | — |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -62,6 +70,7 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 11** |
 | **`[Statedef 401`** | **2X-2** | — |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -70,6 +79,7 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 11** |
 | **`[Statedef 410`** | **2Y** | — |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -86,6 +96,12 @@
 | └── *`-2, CH`* | `type = TargetState` | Executes `TargetState` routine. |
 | └── *`-2, EndState`* | `type = ChangeState` | Redirects player to **State 11** |
 | **`[Statedef 600`** | **JX** | — |
+| └── *`600, Combovar`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, Combovar2`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, Combovar2`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, Combovar4`* | `type = varset` | Executes `varset` routine. |
+| └── *`600, Combovar5`* | `type = varset` | Executes `varset` routine. |
+| └── *`200, Chainvar`* | `type = varrandom` | Executes `varrandom` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelON`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
@@ -110,6 +126,7 @@
 | └── *`-2, HitDef`* | `type = HitDef` | Executes `HitDef` routine. |
 | └── *`-2, CtrlSet`* | `type = CtrlSet` | Executes `CtrlSet` routine. |
 | **`[Statedef 620`** | **JZ** | — |
+| └── *`620, Combovar`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2, cancelOFF`* | `type = VarSet` | Executes `VarSet` routine. |
 | └── *`-2,qbg`* | `type = VarAdd` | Executes `VarAdd` routine. |
 | └── *`-2, Snd`* | `type = PlaySnd` | Plays sound asset: `0, 2` |
